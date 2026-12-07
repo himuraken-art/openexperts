@@ -259,6 +259,34 @@
       "keywords": "IT planning small business, technology budget planning, year end IT review, IT roadmap",
       "angle": "Timely end-of-year piece. Review what happened this year, budget for next year, plan hardware refreshes, review contracts and renewals, assess security posture. A practical planning framework.",
       "used": true
+    },
+    {
+      "slug": "printer-security",
+      "title": "Your Office Printer Is a Security Risk Nobody's Talking About",
+      "keywords": "printer security, network printer vulnerabilities, office printer risk, MFP security, printer hard drive",
+      "angle": "Modern printers are full network computers with hard drives, web servers, and stored credentials. Most have never been updated or hardened. Walk through what attackers can do with a neglected printer and what to do about it.",
+      "used": true
+    },
+    {
+      "slug": "voip-phone-system",
+      "title": "Should Your Business Switch to VoIP? A Straight-Talk Guide",
+      "keywords": "VoIP for small business, business phone system, cloud phone system, VoIP vs landline",
+      "angle": "VoIP can save money and add features, but it has real trade-offs around reliability and emergency calls. Honest comparison of VoIP vs traditional phone, what to look for in a VoIP provider, and what most businesses get wrong during the switch.",
+      "used": false
+    },
+    {
+      "slug": "it-asset-inventory",
+      "title": "Why Every Business Needs an IT Asset Inventory (And How to Build One in a Day)",
+      "keywords": "IT asset inventory, hardware inventory small business, IT asset management, what do I own IT",
+      "angle": "You can't protect what you don't know you have. Walk through building a complete hardware and software inventory, what to track, free tools to help, and how it pays off in security, budgeting, and licensing audits.",
+      "used": false
+    },
+    {
+      "slug": "zero-trust-security",
+      "title": "Zero Trust Security: What It Actually Means for Your Small Business",
+      "keywords": "zero trust security small business, zero trust network, never trust always verify, modern network security",
+      "angle": "Zero trust sounds like enterprise buzzword soup, but the core idea is simple and practical. Break it down in plain English, explain why the old 'castle and moat' model is dead, and show what small businesses can actually do to adopt zero trust principles.",
+      "used": false
     }
   ]
 }
