@@ -279,7 +279,7 @@
       "title": "Why Every Business Needs an IT Asset Inventory (And How to Build One in a Day)",
       "keywords": "IT asset inventory, hardware inventory small business, IT asset management, what do I own IT",
       "angle": "You can't protect what you don't know you have. Walk through building a complete hardware and software inventory, what to track, free tools to help, and how it pays off in security, budgeting, and licensing audits.",
-      "used": false
+      "used": true
     },
     {
       "slug": "zero-trust-security",
